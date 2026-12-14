@@ -52,10 +52,10 @@ main {
    -------------------------------------------------- */
 
 .hero {
-    padding: 105px 0 90px;
+    padding: 55px 0 45px;
     display: grid;
     grid-template-columns: 1.4fr 0.6fr;
-    gap: 85px;
+    gap: 25px;
     align-items: center;
 }
 
