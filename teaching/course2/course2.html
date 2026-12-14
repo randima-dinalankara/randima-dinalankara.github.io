@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><<COURSE TITLE>> | <<NAME>></title>
+  <link rel="stylesheet" href="../../style.css">
+  <style>
+    .course-page{width:min(900px,calc(100% - 48px));margin:auto;padding:65px 0 90px}
+    .back{font-size:11px;color:#7e8982;border-bottom:1px solid #c7d0ca}
+    .course-head{padding:30px 0 35px;border-bottom:1px solid #e1e5e2}
+    .course-head h1{font:500 clamp(38px,5vw,58px)/1.15 'Playfair Display',Georgia,serif;margin:12px 0}
+    .course-head p{color:#707a73;max-width:680px}
+    .course-meta{display:flex;gap:22px;flex-wrap:wrap;font-size:11px;color:#89928c;margin-top:20px}
+    .course-body{display:grid;grid-template-columns:1fr 1fr;gap:55px;padding-top:40px}
+    .course-body h2{font:500 26px 'Playfair Display',Georgia,serif;margin:0 0 15px}
+    .course-body p,.course-body li{font-size:13px;color:#6f7972}
+    .downloads{border-top:1px solid #e1e5e2}
+    .download{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid #e1e5e2;font-size:12px}
+    .download a{font-weight:600;border-bottom:1px solid #bdc6c0}
+    .hint{background:#f5f6f4;padding:15px;font-size:11px;color:#747e77;margin-top:20px}
+    @media(max-width:650px){.course-body{grid-template-columns:1fr;gap:35px}.course-page{width:calc(100% - 36px)}}
+  </style>
+</head>
+<body>
+  <main class="course-page">
+    <a class="back" href="../../index.html">← Back to academic profile</a>
+    <header class="course-head">
+      <p class="eyebrow">TEACHING · <<COURSE CODE>></p>
+      <h1><<COURSE TITLE>></h1>
+      <p><<SHORT COURSE DESCRIPTION>></p>
+      <div class="course-meta"><span><<DEGREE / LEVEL>></span><span><<SEMESTER>></span><span><<CREDITS>></span></div>
+    </header>
+    <div class="course-body">
+      <section>
+        <h2>Course overview</h2>
+        <p><<COURSE DESCRIPTION, SCOPE AND CONTENT>></p>
+        <h2 style="margin-top:34px">Learning outcomes</h2>
+        <ul>
+          <li><<LEARNING OUTCOME 1>></li>
+          <li><<LEARNING OUTCOME 2>></li>
+          <li><<LEARNING OUTCOME 3>></li>
+        </ul>
+        <h2 style="margin-top:34px">Assessment</h2>
+        <p><<ASSESSMENT METHODS AND IMPORTANT INFORMATION>></p>
+      </section>
+      <aside>
+        <h2>Lecture materials</h2>
+        <div class="downloads">
+          <div class="download"><span>Lecture 01 · <<TOPIC>></span><a href="materials/lecture1.pdf">PDF ↗</a></div>
+          <div class="download"><span>Lecture 02 · <<TOPIC>></span><a href="materials/lecture2.pdf">PDF ↗</a></div>
+        </div>
+        <p class="hint">Place lecture files in this course's <strong>materials</strong> folder and update the links above. PDF and PPTX files can both be linked here.</p>
+        <h2 style="margin-top:35px">Course information</h2>
+        <p><<OFFICE HOURS / CONTACT / LMS LINK / RECOMMENDED READING>></p>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
