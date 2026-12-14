@@ -568,3 +568,74 @@ footer a {
         display: none;
     }
 }
+
+/* --------------------------------------------------
+   Compact section spacing
+   -------------------------------------------------- */
+
+.hero {
+    padding-top: 55px;
+    padding-bottom: 45px;
+}
+
+.content-section {
+    padding-top: 35px;
+    padding-bottom: 35px;
+    gap: 35px;
+}
+
+.section-content h2 {
+    margin-bottom: 18px;
+}
+
+.section-lead {
+    margin-bottom: 20px;
+}
+
+.interest-grid,
+.project-grid {
+    gap: 12px;
+}
+
+.interest,
+.project {
+    padding: 18px;
+}
+
+.publication,
+.compact-list article {
+    padding-top: 14px;
+    padding-bottom: 14px;
+}
+
+.teaching-row {
+    padding-top: 14px;
+    padding-bottom: 14px;
+}
+
+.contact {
+    padding-top: 45px;
+    padding-bottom: 45px;
+    gap: 35px;
+}
+
+/* Reduce spacing on smaller screens */
+
+@media (max-width: 760px) {
+    .hero {
+        padding-top: 40px;
+        padding-bottom: 35px;
+    }
+
+    .content-section {
+        padding-top: 28px;
+        padding-bottom: 28px;
+        gap: 12px;
+    }
+
+    .contact {
+        padding-top: 35px;
+        padding-bottom: 35px;
+        gap: 20px;
+    }
+}
