@@ -8,3 +8,14 @@
   padding: 1rem 2rem;
   background-color: #f4f4f4;
 }
+
+.small-figure {
+  width: 100px;
+  margin: 0; /* Removes default browser spacing */
+}
+
+.small-figure img {
+  width: 100%;  /* Shrinks the image to fit the 100px container */
+  height: auto; /* Prevents stretching or squishing */
+  display: block;
+}
