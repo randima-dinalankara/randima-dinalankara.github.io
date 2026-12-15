@@ -1,5 +1,5 @@
 
-@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap');
+@import url('https://googleapis.com');
 
 .site-header {
   display: flex;
@@ -7,6 +7,38 @@
   align-items: center;            /* Vertically centers content */
   padding: 1rem 2rem;
   background-color: #f4f4f4;
+}
+
+body {
+  font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  color: #1f2937;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+h1{
+  color:#3B0A11; //Darkest Burgundy
+}
+h2{
+  color:#6E1423; //Academic Maroon
+}
+h3{
+  color:#3D3536;//Warm Dark Slate
+}
+h4{
+  color:#6B5B5E;//Muted Mauve-Gray
+}
+
+/* Optional: For [PDF], [Code], BibTeX tags, or code blocks */
+code, pre, .tag {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.9em;
 }
 
 .small-figure {
