@@ -12,8 +12,8 @@
 body {
   font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 16px;
-  line-height: 1.65;
-  color: #1f2937;
+  line-height: 1.25;
+  color: #222222;
 }
 
 h1, h2, h3, h4 {
@@ -23,10 +23,10 @@ h1, h2, h3, h4 {
 }
 
 h1{
-  color:#3B0A11; /*Darkest Burgundy*/
+  color:#8B1A1A; /*#3B0A11; /*Darkest Burgundy*/
 }
 h2{
-  color:#6E1423; /*Academic Maroon*/
+  color:#B22222; /*#6E1423; /*Academic Maroon*/
 }
 h3{
   color:#3D3536;/*Warm Dark Slate*/
@@ -34,7 +34,11 @@ h3{
 h4{
   color:#6B5B5E;/*Muted Mauve-Gray*/
 }
-
+p{
+    margin-top: 0;
+    margin-bottom: 4px;
+    line-height: 1.25;
+}
 /* Optional: For [PDF], [Code], BibTeX tags, or code blocks */
 code, pre, .tag {
   font-family: 'IBM Plex Mono', monospace;
