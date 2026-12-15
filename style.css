@@ -23,16 +23,16 @@ h1, h2, h3, h4 {
 }
 
 h1{
-  color:#3B0A11; //Darkest Burgundy
+  color:#3B0A11; /*Darkest Burgundy*/
 }
 h2{
-  color:#6E1423; //Academic Maroon
+  color:#6E1423; /*Academic Maroon*/
 }
 h3{
-  color:#3D3536;//Warm Dark Slate
+  color:#3D3536;/*Warm Dark Slate*/
 }
 h4{
-  color:#6B5B5E;//Muted Mauve-Gray
+  color:#6B5B5E;/*Muted Mauve-Gray*/
 }
 
 /* Optional: For [PDF], [Code], BibTeX tags, or code blocks */
